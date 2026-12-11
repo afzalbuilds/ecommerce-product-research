@@ -9,7 +9,7 @@
     {
       "name": "ecommerce-product-research",
       "source": "./",
-      "description": "E-commerce Product & Price Research: Amazon, Walmart, Target, eBay, Google Shopping, TikTok Shop, Lazada, MercadoLibre, Shopify stores, AliExpress and Alibaba inside Claude. Price checks, competitor store audits, product sourcing. Pay per result on Apify.",
+      "description": "E-commerce Product & Price Research: Amazon, Walmart, Target, Lowe's, Menards, eBay, Google Shopping, TikTok Shop, Shopify stores, regional marketplaces, AliExpress and Alibaba inside Claude. Price checks, competitor store audits, product sourcing. Pay per result on Apify.",
       "category": "productivity",
       "tags": [
         "ecommerce",
@@ -19,7 +19,8 @@
         "shopify",
         "sourcing",
         "competitor analysis",
-        "marketplaces"
+        "marketplaces",
+        "home improvement"
       ]
     }
   ]

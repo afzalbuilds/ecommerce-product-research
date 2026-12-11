@@ -1,9 +1,9 @@
 # E-commerce Product & Price Research
 
-This extension researches products, prices, competitor stores and suppliers on Amazon, Walmart, Target, eBay, Google Shopping, TikTok Shop, Lazada, MercadoLibre, Shopify stores, AliExpress and Alibaba, with Imzlab Technologies' Actors on Apify, through the `ecommerce-research` MCP server. The full instructions live in the extension's skills. Activate the matching skill before you call any of the server's tools:
+This extension researches products, prices, competitor stores and suppliers on Amazon, Walmart, Target, Lowe's, Menards, eBay, Google Shopping, TikTok Shop, Lazada, MercadoLibre, Magazine Luiza, Rakuten Japan, Daraz, Wildberries, Shopify stores, AliExpress and Alibaba, with Imzlab Technologies' Actors on Apify, through the `ecommerce-research` MCP server. The full instructions live in the extension's skills. Activate the matching skill before you call any of the server's tools:
 
 - `product-research`: products for a keyword or category across marketplaces, and Amazon Best Sellers.
-- `price-check`: one product's current price everywhere, with Amazon offers.
+- `price-check`: one product's current price everywhere, with Amazon offers and store prices at Lowe's and Menards.
 - `competitor-store-audit`: a Shopify or TikTok Shop store's catalog, pricing, launches and apps.
 - `product-sourcing`: Alibaba and AliExpress suppliers against retail prices, with a margin estimate.
 - `ecommerce-cost-estimate`: the Apify cost of a job before running it.

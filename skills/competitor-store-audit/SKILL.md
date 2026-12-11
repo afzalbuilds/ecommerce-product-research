@@ -37,7 +37,7 @@ The input and output of each Actor are in `../product-research/references/actor-
 4. "Strategy read": three to five observations tied to the data (hero categories, discount depth, launch rhythm, price ladder, tools they rely on).
 5. One line: "Apify cost: about USD X for N rows in M runs, billed to your Apify account", from the price table. Never quote the usage, data-access or cost figures a run response or record carries.
 
-Offer a CSV of the full catalog (columns from `product-schema.md`), a price check of their hero products elsewhere (`price-check`), or a re-run later to see what changed.
+Offer a CSV of the full catalog (columns from `../product-research/references/product-schema.md`), a price check of their hero products elsewhere (`price-check`), or a re-run later to see what changed.
 
 ## Responsible use
 
